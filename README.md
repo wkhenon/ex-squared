@@ -10,7 +10,17 @@ Ex Squared turns a selected expense section in an Obsidian note into a formatted
 
 The workbook groups expenses by card. Each card has a section header with its total, followed by payment-source subtotals. The first hashtag on each expense bullet identifies the payment source; the second identifies the card. Day-level parenthetical totals and other day-level tags are ignored.
 
-For example:
+## Example
+
+In Obsidian, expenses are nested under dated day bullets. Each expense starts with a payment-source tag, a card tag, and an amount. Select from **Budget for Period** through the last expense bullet before exporting.
+
+<img src="assets/example-budget.gif" alt="Selecting the budget heading through the final expense bullet in Obsidian" width="360">
+
+The exported Excel workbook groups those expenses by card and shows a subtotal for each payment source:
+
+![Example Excel summary showing card totals and payment-source subtotals](assets/example-budget-expense-summary.png)
+
+Use this Markdown template to format an expense section:
 
 ```markdown
 ***Budget for Period: $0.00***
